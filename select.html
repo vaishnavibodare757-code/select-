@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     
+    <h1>Hello DOM</h1>
+    <h1 class="classA">Hello DOM</h1>
+    <h1>Hello DOM</h1>
+    <h1 id="myid">Hello DOM</h1>
+        
+    <h1 class="classA">Hello H3</h3>
+
+<script>
+
+    //1.Tag selector:
+    let h1=document.getElementByTagName("h1")[0];
+    console.lag(h1);
+    h1.innerText="I am js"
+
+    //2.Class selector:
+    let classSelect=document.getElementsByclassName("classA");
+
+    console.lag(classSelect[1]);
+
+    //3.Id selector:
+
+    let myid=document.getElementsById("myid");
+    console.log(myid);
+
+    //4.Query selector:
+    let q=document.body.queryselectorAll("#myid");
+    console.log("Query selector");
+
+    console.log(q);
+    </script>
+
+</body>
+</html>
